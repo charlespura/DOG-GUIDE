@@ -55,3 +55,7 @@ The pasted original contains **120 facts, 58 good-food entries, and 62 bad-food 
 `src/knowledge.json` contains the restored text, original wording, reference URLs, and food preparation notes. `scripts/restore-guide.mjs` regenerates it from the historical copy and explicit editorial corrections. Food entries distinguish occasional treats, caution, veterinary review, avoidance, toxicity, obstruction, and preparation-dependent concerns. The original good-food list includes items now marked **Avoid**, such as almonds and cherries; it should never be treated as a blanket list of safe foods.
 
 After editing the historical copy or the explicit corrections, regenerate the data with `node scripts/restore-guide.mjs`.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)

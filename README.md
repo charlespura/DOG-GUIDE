@@ -58,4 +58,4 @@ After editing the historical copy or the explicit corrections, regenerate the da
 
 ---
 
-Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
+Built by [Charles Pura](https://charlespura.vercel.app) · [GitHub](https://github.com/charlespura)
